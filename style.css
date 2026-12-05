@@ -1,0 +1,122 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, "Hiragino Sans", "Yu Gothic", sans-serif;
+  color: #2c220d;
+  background: #f7ce51;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 5vw, 5rem);
+  background: linear-gradient(145deg, #ffecaa 0%, #f7ce51 65%, #edb531 100%);
+}
+
+main {
+  width: min(100%, 57rem);
+  padding: clamp(1.4rem, 7vw, 5.5rem);
+  background: #fffaf0;
+  border: 1px solid #634514;
+  border-top: 0.65rem solid #2c220d;
+  box-shadow: clamp(0.3rem, 1.4vw, 1rem) clamp(0.3rem, 1.4vw, 1rem) #b98726;
+}
+
+.edition {
+  margin: 0 0 1.2rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid #c6a453;
+  font-size: 0.93rem;
+  font-weight: 650;
+}
+
+.edition span {
+  color: #685124;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.3rem, 4.2vw, 2.65rem);
+  font-weight: 730;
+  line-height: 1.45;
+  line-break: strict;
+}
+
+h1 strong {
+  display: inline-block;
+  background: linear-gradient(transparent 67%, #ffda62 67%, #ffda62 88%, transparent 88%);
+  font-size: 1.9em;
+  letter-spacing: -0.035em;
+  line-height: 1.13;
+}
+
+.narrow {
+  display: none;
+}
+
+.author {
+  margin: 1.3rem 0 2rem;
+  font-size: 1.06rem;
+  font-weight: 650;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1.15rem;
+  border: 1px solid #2c220d;
+  color: inherit;
+  font-weight: 650;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #ffe599;
+}
+
+.primary {
+  color: #fffaf0;
+  background: #2c220d;
+}
+
+.primary:hover {
+  background: #574119;
+}
+
+.button:focus-visible {
+  outline: 3px solid #906000;
+  outline-offset: 3px;
+}
+
+.details {
+  margin: 1rem 0 0;
+  color: #685124;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 34rem) {
+  .narrow {
+    display: initial;
+  }
+}
+
+@media (max-width: 25rem) {
+  .button {
+    width: 100%;
+  }
+}
