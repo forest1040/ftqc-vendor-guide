@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全375ページの公開レビュー版PDF。GitHub Issuesで部分レビューを募集中。">
-  <meta name="theme-color" content="#fff9e9">
+  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全375ページの公開レビュー版PDF。超伝導・イオントラップ・中性原子・光量子・Cat・シリコンスピンの設計と誤り訂正、実行基盤を解説。GitHub Issuesで部分レビューを募集中。">
+  <meta name="theme-color" content="#14233a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="各ベンダーのハードウェアから学ぶ FTQC 技術">
-  <meta property="og:description" content="誤り耐性量子計算の公開レビュー版PDF。GitHub Issuesで部分レビューを募集中。">
+  <meta property="og:description" content="物理実装から誤り訂正・論理演算・実行系まで。全375ページの公開レビュー版PDFを無料公開。">
   <meta property="og:url" content="https://forest1040.github.io/ftqc-vendor-guide/">
   <link rel="canonical" href="https://forest1040.github.io/ftqc-vendor-guide/">
   <title>各ベンダーのハードウェアから学ぶ FTQC 技術</title>
@@ -15,114 +15,142 @@
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
-  <header class="wrap site-header">
-    <a class="brand" href="./" lang="en">FTQC Vendor Guide</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="FTQC Vendor Guide ホーム"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span lang="en">FTQC / VENDOR GUIDE</span></a>
     <nav aria-label="メインナビゲーション">
       <a href="#revision">公開版</a>
       <a href="#contents">目次</a>
-      <a href="#purpose">公開の目的</a>
       <a href="#feedback">フィードバック</a>
-      <a href="https://github.com/forest1040/ftqc-vendor-guide">GitHub</a>
+      <a href="https://github.com/forest1040/ftqc-vendor-guide">GitHub ↗</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="wrap hero" aria-labelledby="title">
-      <div>
-        <p class="edition">永遠のβ版 <span lang="en">/ Perpetual Beta</span></p>
-        <h1 id="title">各ベンダーの<br>ハードウェアから学ぶ<br><strong>FTQC 技術</strong></h1>
-        <p class="intro">各社の装置構成と研究成果から、誤り耐性量子計算の物理実装、誤り訂正、実行基盤を学ぶ技術ガイドです。</p>
-        <p class="author">森 俊夫</p>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow" lang="en">PERPETUAL BETA / 永遠のβ版</p>
+        <h1 id="title">各ベンダーの<br>ハードウェアから学ぶ<br><span>FTQC 技術。</span></h1>
+        <p class="subtitle">物理実装から誤り訂正・<br>論理演算・実行系まで</p>
+        <p class="intro">各社の装置構成と研究成果をたどりながら、誤り耐性量子計算（FTQC）に必要な物理実装、誤り訂正、実行基盤を学ぶ日本語の技術ガイドです。</p>
         <div class="actions">
-          <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む</a>
-          <a class="button" href="FTQC_Vendor_Guide.pdf" download>PDFをダウンロード</a>
+          <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="FTQC_Vendor_Guide.pdf" download>ダウンロード <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="details">公開レビュー版 v2026.12.2 · 全375ページ · 約3 MB<br>
+        <p class="file-info">森 俊夫 著 · 公開レビュー版 v2026.12.2 · 日本語 / 全375ページ / PDF 約3 MB<br>
           基礎調査の基準日 2026年11月14日 · 本文最終改訂日 2026年12月5日</p>
       </div>
       <div class="book-area" aria-hidden="true">
         <div class="book">
-          <p class="book-series" lang="en">A Living Survey of Fault-Tolerant Quantum Computing</p>
-          <p class="book-title">FTQC 技術</p>
-          <div class="book-lines"></div>
-          <p class="book-author">森 俊夫</p>
+          <div class="book-top">A LIVING SURVEY OF<br>FAULT-TOLERANT QUANTUM COMPUTING</div>
+          <div class="book-title">各ベンダーの<br>ハードウェアから学ぶ<br><b>FTQC 技術</b></div>
+          <div class="lattice">
+            <i></i><i></i><i></i><i></i><i></i>
+            <i></i><i class="z"></i><i></i><i class="x"></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i>
+            <i></i><i class="x"></i><i></i><i class="z"></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="book-bottom">森 俊夫<span>PHYSICS → CODES → EXECUTION</span></div>
         </div>
+        <p class="book-caption">SIX PLATFORMS · ONE THRESHOLD</p>
       </div>
     </section>
 
-    <section class="wrap revision split" id="revision" aria-labelledby="revision-title">
-      <div>
+    <section class="revision wrap" id="revision" aria-labelledby="revision-title">
+      <div class="section-heading">
+        <p class="eyebrow">v2026.12.2 / PUBLIC REVIEW EDITION</p>
         <h2 id="revision-title">この公開版で扱う内容</h2>
         <p>初回公開版では、ゲートの仕組みや原子の輸送を図解し、量子計算機とHPCの連携事例を追補しました。v2026.12.2ではフィードバック先の案内を更新しています。</p>
-        <a href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.2">GitHubで公開版を確認</a>
       </div>
       <dl class="revision-list">
         <div><dt>イオントラップのゲートと輸送</dt><dd>CZゲートの構成、レーザーパワーとゲート時間の関係、イオンの分離・合流と輸送経路の選び方を解説します。</dd></div>
         <div><dt>中性原子の制御と精度</dt><dd>RydbergブロッケードによるCZゲートのパルス列と、レーザーパワー・速度・精度の関係を説明します。光ピンセットによる原子の再配置も図解します。</dd></div>
         <div><dt>量子・HPC連携</dt><dd>実時間復号や装置制御と、HPC上の応用ワークフローの役割を整理します。理研・Quantinuumの「黎明」のH2更新も取り上げます。</dd></div>
       </dl>
+      <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.2">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
     </section>
 
-    <section class="themes" aria-labelledby="themes-title">
+    <section class="platforms" aria-labelledby="platforms-title">
       <div class="wrap">
-        <h2 id="themes-title">装置からFTQCを読み解く</h2>
-        <div class="theme-grid">
-          <article><h3>物理実装</h3><p>超伝導、イオントラップ、中性原子、光量子、Cat・ボソニック、シリコンスピンの設計と主要実験をたどります。</p></article>
-          <article><h3>誤り訂正と実行基盤</h3><p>論理誤り率、符号の違い、実時間復号、資源の供給など、論理回路に必要な条件を比較します。</p></article>
-          <article><h3>研究史とロードマップ</h3><p>各社の実験や設計変更を時系列で整理し、公表された目標と、実現に必要な技術を確認します。</p></article>
+        <div class="section-heading">
+          <p class="eyebrow">SIX HARDWARE PLATFORMS</p>
+          <h2 id="platforms-title">6つの方式、同じ一つの目標。</h2>
+          <p>方式ごとの設計原理と主要な実証を、共通の物差しで読み比べます。</p>
+        </div>
+        <div class="platform-grid">
+          <a href="FTQC_Vendor_Guide.pdf#page=26"><span class="number">03 / SUPERCONDUCTING</span><h3>超伝導</h3><p>トランズモンの制御と測定から、Google・IBM・IQM の符号と接続設計までをたどります。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=58"><span class="number">04 / TRAPPED IONS</span><h3>イオントラップ</h3><p>共有振動と輸送が接続性や実行時間を決める仕組みから、Quantinuum と IonQ の実験までをたどります。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=89"><span class="number">05 / NEUTRAL ATOMS</span><h3>中性原子</h3><p>光ピンセットによる原子の移動と Rydberg ゲートから、損失の検出・補充と並列論理演算までをたどります。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=117"><span class="number">06 / PHOTONICS</span><h3>光量子</h3><p>光損失と資源状態の考え方から、融合型計算、外側符号、古典制御の期限までを比較します。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=131"><span class="number">07 / BOSONIC</span><h3>Cat・ボソニック</h3><p>振動子の物理的保護と外側符号の役割を分け、バイアスと実時間チェックの条件を整理します。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=144"><span class="number">08 / SILICON SPIN</span><h3>シリコンスピン</h3><p>量子ドットの制御と読み出しから、単位セルの実験と配列全体の論理性能の違いまでを整理します。</p></a>
         </div>
       </div>
     </section>
 
-    <section class="wrap contents" id="contents" aria-labelledby="contents-title">
-      <h2 id="contents-title">目次</h2>
-      <p>章を選ぶとPDFの該当箇所を開きます。表示のページ番号は本文の表記です。</p>
-      <div class="contents-grid">
-        <div>
-          <h3>第I部　比較の物差しと物理実装</h3>
+    <section class="themes wrap" aria-labelledby="themes-title">
+      <div class="section-heading">
+        <p class="eyebrow">THREE PERSPECTIVES</p>
+        <h2 id="themes-title">装置からFTQCを読み解く。</h2>
+      </div>
+      <div class="theme-grid">
+        <article><span class="number">01 / PHYSICS</span><h3>物理実装</h3><p>超伝導、イオントラップ、中性原子、光量子、Cat・ボソニック、シリコンスピンの設計と主要実験をたどります。</p></article>
+        <article><span class="number">02 / CODES &amp; EXECUTION</span><h3>誤り訂正と実行基盤</h3><p>論理誤り率、符号の違い、実時間復号、資源の供給など、論理回路に必要な条件を比較します。</p></article>
+        <article><span class="number">03 / ROADMAPS</span><h3>研究史とロードマップ</h3><p>各社の実験や設計変更を時系列で整理し、公表された目標と、実現に必要な技術を確認します。</p></article>
+      </div>
+    </section>
+
+    <section class="contents" id="contents" aria-labelledby="contents-title">
+      <div class="wrap contents-inner">
+        <div class="contents-intro">
+          <p class="eyebrow">INSIDE THE GUIDE</p>
+          <h2 id="contents-title">比較の物差しから、<br>研究課題まで。</h2>
+          <p>全4部17章と付録で構成しています。章を選ぶとPDFの該当箇所を開きます。</p>
+          <p>右端のページ番号は本文の表記です。</p>
+        </div>
+        <div class="parts">
+          <h3 class="part"><span>PART I</span>比較の物差しと物理実装</h3>
           <ol class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=12">何をもってFTQCの進展とするか <small>p. 2</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=18">物理デバイスからチェック回路へ <small>p. 8</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=12"><span>01</span><strong>何をもってFTQCの進展とするか</strong><small>p. 2</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=18"><span>02</span><strong>物理デバイスからチェック回路へ</strong><small>p. 8</small></a></li>
           </ol>
-          <h3>第II部　方式別の設計原理と主要な実証</h3>
-          <ol class="chapters" start="3">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=26">超伝導 <small>p. 16</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=58">イオントラップ <small>p. 48</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=89">中性原子 <small>p. 79</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=117">光量子 <small>p. 107</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=131">Cat・ボソニック <small>p. 121</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=144">シリコンスピン <small>p. 134</small></a></li>
+          <h3 class="part"><span>PART II</span>方式別の設計原理と主要な実証</h3>
+          <ol class="chapters">
+            <li><a href="FTQC_Vendor_Guide.pdf#page=26"><span>03</span><strong>超伝導</strong><small>p. 16</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=58"><span>04</span><strong>イオントラップ</strong><small>p. 48</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=89"><span>05</span><strong>中性原子</strong><small>p. 79</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=117"><span>06</span><strong>光量子</strong><small>p. 107</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=131"><span>07</span><strong>Cat・ボソニック</strong><small>p. 121</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=144"><span>08</span><strong>シリコンスピン</strong><small>p. 134</small></a></li>
           </ol>
-        </div>
-        <div>
-          <h3>第III部　実行系と方式横断の研究課題</h3>
-          <ol class="chapters" start="9">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=159">古典制御・実時間復号・資源供給 <small>p. 149</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=176">量子・HPC統合とFTQC実行基盤 <small>p. 166</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=194">方式比較のケーススタディ <small>p. 184</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=209">ハードウェア方式の横断比較表 <small>p. 199</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=222">量子誤り訂正符号と光学資源 <small>p. 212</small></a></li>
+          <h3 class="part"><span>PART III</span>実行系と方式横断の研究課題</h3>
+          <ol class="chapters">
+            <li><a href="FTQC_Vendor_Guide.pdf#page=159"><span>09</span><strong>古典制御・実時間復号・資源供給</strong><small>p. 149</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=176"><span>10</span><strong>量子・HPC統合とFTQC実行基盤</strong><small>p. 166</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=194"><span>11</span><strong>方式比較のケーススタディ</strong><small>p. 184</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=209"><span>12</span><strong>ハードウェア方式の横断比較表</strong><small>p. 199</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=222"><span>13</span><strong>量子誤り訂正符号と光学資源</strong><small>p. 212</small></a></li>
           </ol>
-          <h3>第IV部　各社の研究の経緯とロードマップ</h3>
-          <ol class="chapters" start="14">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=230">各社のロードマップと技術課題 <small>p. 220</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=264">実験・推定・対応でつなぐ研究史 <small>p. 254</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=276">年度別マイルストーン <small>p. 266</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=337">統合されたFTQCの研究課題 <small>p. 327</small></a></li>
+          <h3 class="part"><span>PART IV</span>各社の研究の経緯とロードマップ</h3>
+          <ol class="chapters">
+            <li><a href="FTQC_Vendor_Guide.pdf#page=230"><span>14</span><strong>各社のロードマップと技術課題</strong><small>p. 220</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=264"><span>15</span><strong>実験・推定・対応でつなぐ研究史</strong><small>p. 254</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=276"><span>16</span><strong>年度別マイルストーン</strong><small>p. 266</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=337"><span>17</span><strong>統合されたFTQCの研究課題</strong><small>p. 327</small></a></li>
           </ol>
-          <h3>付録と参考文献</h3>
-          <ul class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=346">記号と実験条件の読み方 <small>p. 336</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=358">参考文献 <small>p. 348</small></a></li>
-          </ul>
+          <h3 class="part"><span>APPENDIX</span>付録と参考文献</h3>
+          <ol class="chapters">
+            <li><a href="FTQC_Vendor_Guide.pdf#page=346"><span>A</span><strong>記号と実験条件の読み方</strong><small>p. 336</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=358"><span>—</span><strong>参考文献</strong><small>p. 348</small></a></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <section class="wrap purpose split" id="purpose" aria-labelledby="purpose-title">
+    <section class="notes wrap" id="purpose" aria-labelledby="purpose-title">
       <div>
-        <h2 id="purpose-title">公開の目的</h2>
-        <p class="notes-label">本書の比較・検証について</p>
+        <p class="eyebrow">WHY PERPETUAL BETA</p>
+        <h2 id="purpose-title">公開の目的と、<br>比較・検証について</h2>
       </div>
       <div>
         <p>FTQCの研究成果や装置、各社のロードマップは変化し続けています。本書を無料で公開するのは、現時点の調査を広く利用していただき、読者からの訂正や新しい出典を取り入れながら継続的に検証・更新するためです。</p>
@@ -130,23 +158,36 @@
       </div>
     </section>
 
-    <section class="wrap feedback split" id="feedback" aria-labelledby="feedback-title">
-      <div>
-        <h2 id="feedback-title">GitHub Issuesで<br>指摘をお寄せください</h2>
-        <a class="button primary" href="https://github.com/forest1040/ftqc-vendor-guide/issues/new">GitHubでIssueを作成</a>
+    <section class="feedback wrap" id="feedback" aria-labelledby="feedback-title">
+      <div class="feedback-head">
+        <p class="eyebrow">OPEN REVIEW</p>
+        <h2 id="feedback-title">一つの数値、一つの図から。<br>指摘をお寄せください。</h2>
+        <a class="button accent" href="https://github.com/forest1040/ftqc-vendor-guide/issues/new">GitHubでIssueを作成 <span aria-hidden="true">↗</span></a>
       </div>
-      <div>
+      <div class="feedback-body">
         <p>研究者、エンジニア、ベンダー関係者、学生など、読者の皆さまからの部分レビューを歓迎します。一つの数値、図、節についての指摘や、より適切な一次資料の紹介だけでも歓迎します。</p>
         <p>Issueには、読んだ版と該当する章・ページ、気になった記述を添えてください。一次資料があれば、リンクや図表番号もお知らせください。</p>
-        <p class="contacts">メールやXでも受け付けています。 <a href="mailto:forest1040@gmail.com">forest1040@gmail.com</a> · <a href="https://x.com/forest1040">Xの @forest1040</a></p>
+        <p class="contacts">メールやXでも受け付けています。<br><a href="mailto:forest1040@gmail.com">forest1040@gmail.com</a> · <a href="https://x.com/forest1040">X @forest1040</a></p>
       </div>
+    </section>
+
+    <section class="closing wrap">
+      <div>
+        <p class="eyebrow">START READING</p>
+        <h2>装置の向こうにある、誤り耐性へ。</h2>
+        <p>全17章・付録・参考文献を、1冊のPDFに。</p>
+      </div>
+      <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 
   <footer class="wrap">
-    <a href="https://github.com/forest1040/ftqc-vendor-guide">GitHubリポジトリ</a>
-    <a href="https://github.com/forest1040/ftqc-vendor-guide/releases">公開版の一覧</a>
-    <a href="https://github.com/forest1040/ftqc-vendor-guide/issues">Issue一覧</a>
+    <span lang="en">FTQC Vendor Guide — Perpetual Beta</span>
+    <span class="footer-links">
+      <a href="https://github.com/forest1040/ftqc-vendor-guide">GitHubリポジトリ ↗</a>
+      <a href="https://github.com/forest1040/ftqc-vendor-guide/releases">公開版の一覧 ↗</a>
+      <a href="https://github.com/forest1040/ftqc-vendor-guide/issues">Issue一覧 ↗</a>
+    </span>
   </footer>
 </body>
 </html>
