@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全388ページの公開レビュー版PDF。超伝導・イオントラップ・中性原子・光量子・Cat・シリコンスピンの設計と誤り訂正、実行基盤を解説。GitHub Issuesで部分レビューを募集中。">
+  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全389ページの公開レビュー版PDF。超伝導・イオントラップ・中性原子・光量子・Cat・シリコンスピンの設計と誤り訂正、実行基盤を解説。GitHub Issuesで部分レビューを募集中。">
   <meta name="theme-color" content="#14233a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="各ベンダーのハードウェアから学ぶ FTQC 技術">
-  <meta property="og:description" content="物理実装から誤り訂正・論理演算・実行系まで。全388ページの公開レビュー版PDFを無料公開。">
+  <meta property="og:description" content="物理実装から誤り訂正・論理演算・実行系まで。全389ページの公開レビュー版PDFを無料公開。">
   <meta property="og:url" content="https://forest1040.github.io/ftqc-vendor-guide/">
   <link rel="canonical" href="https://forest1040.github.io/ftqc-vendor-guide/">
   <title>各ベンダーのハードウェアから学ぶ FTQC 技術</title>
@@ -36,7 +36,7 @@
           <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href="FTQC_Vendor_Guide.pdf" download>ダウンロード <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="file-info">森 俊夫 著 · 公開レビュー版 v2026.12.8 · 日本語 / 全388ページ / PDF 約3 MB<br>
+        <p class="file-info">森 俊夫 著 · 公開レビュー版 v2026.12.9 · 日本語 / 全389ページ / PDF 約3 MB<br>
           基礎調査の基準日 2026年11月14日 · 本文最終改訂日 2026年12月16日</p>
       </div>
       <div class="book-area" aria-hidden="true">
@@ -58,11 +58,12 @@
 
     <section class="revision wrap" id="revision" aria-labelledby="revision-title">
       <div class="section-heading">
-        <p class="eyebrow">v2026.12.8 / PUBLIC REVIEW EDITION</p>
+        <p class="eyebrow">v2026.12.9 / PUBLIC REVIEW EDITION</p>
         <h2 id="revision-title">この公開版で扱う内容</h2>
-        <p>v2026.12.8では、全17章・序文・付録の文章を推敲し、定型的な言い回しや重複した注意書き、過剰な強調を整理して読みやすく改訂しました（数値・出典・図表の技術内容は維持しています）。</p>
+        <p>v2026.12.9では、第14章にQPU間の光インターコネクト多重化要件（double-click方式とSiV光量子メモリ補助方式の比較）と期待生成時間のスケーリング図を追補しました。</p>
       </div>
       <dl class="revision-list">
+        <div><dt>光インターコネクトの多重化要件とSiVメモリ補助</dt><dd>Rains上界とDEJMPS蒸留シミュレーションによる評価（arXiv:2612.19602v1）を取り上げ、低光子到達確率域でメモリ補助方式が並列リンク数を削減できる条件と、保存誤りによる損益分岐を示します。</dd></div>
         <div><dt>分散Walking Cat</dt><dd>モジュール間の論理測定とベル対蒸留を図解します。19台構成が単一装置と同等の実行時間になるための供給条件も示します。</dd></div>
         <div><dt>IQMのQEC研究環境と量子・GPU連携</dt><dd>Haloceneの公開仕様とロードマップ、設計ツールとQEC講座を紹介します。IQMとAMDが実機とGPUを使って検証した小規模の量子化学ワークフローも取り上げます。</dd></div>
         <div><dt>分散FTQCと入力確定後の待ち時間</dt><dd>secp256k1を例に、公開鍵が判明する前の準備と判明後の計算を分けた分散FTQCの資源推定（約21秒）を紹介します。IonQの1試行約25.7日やcat方式のRSA-2048の期待実行時間とは、時間の起点と対象問題が異なることを説明します。</dd></div>
@@ -73,7 +74,7 @@
         <div><dt>中性原子の制御と精度</dt><dd>RydbergブロッケードによるCZゲートのパルス列と、レーザーパワー・速度・精度の関係を説明します。光ピンセットによる原子の再配置も図解します。</dd></div>
         <div><dt>量子・HPC連携</dt><dd>実時間復号や装置制御と、HPC上の応用ワークフローの役割を整理します。理研・Quantinuumの「黎明」のH2更新も取り上げます。</dd></div>
       </dl>
-      <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.8">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
+      <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.9">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
     </section>
 
     <section class="platforms" aria-labelledby="platforms-title">
@@ -140,14 +141,14 @@
           <h3 class="part"><span>PART IV</span>各社の研究の経緯とロードマップ</h3>
           <ol class="chapters">
             <li><a href="FTQC_Vendor_Guide.pdf#page=234"><span>14</span><strong>各社のロードマップと技術課題</strong><small>p. 224</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=272"><span>15</span><strong>実験・推定・対応でつなぐ研究史</strong><small>p. 262</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=284"><span>16</span><strong>年度別マイルストーン</strong><small>p. 274</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=349"><span>17</span><strong>統合されたFTQCの研究課題</strong><small>p. 339</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=273"><span>15</span><strong>実験・推定・対応でつなぐ研究史</strong><small>p. 263</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=285"><span>16</span><strong>年度別マイルストーン</strong><small>p. 275</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=350"><span>17</span><strong>統合されたFTQCの研究課題</strong><small>p. 340</small></a></li>
           </ol>
           <h3 class="part"><span>APPENDIX</span>付録と参考文献</h3>
           <ol class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=358"><span>A</span><strong>記号と実験条件の読み方</strong><small>p. 348</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=370"><span>—</span><strong>参考文献</strong><small>p. 360</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=359"><span>A</span><strong>記号と実験条件の読み方</strong><small>p. 349</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=371"><span>—</span><strong>参考文献</strong><small>p. 361</small></a></li>
           </ol>
         </div>
       </div>
