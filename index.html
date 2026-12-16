@@ -28,10 +28,10 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="title">
       <div class="hero-copy">
-        <p class="eyebrow" lang="en">PERPETUAL BETA / 永遠のβ版</p>
-        <h1 id="title">各ベンダーの<br>ハードウェアから学ぶ<br><span>FTQC 技術。</span></h1>
+        <p class="eyebrow">公開レビュー版 / 永遠のβ版</p>
+        <h1 id="title">各ベンダーの<br>ハードウェアから学ぶ<br><span>FTQC 技術</span></h1>
         <p class="subtitle">物理実装から誤り訂正・<br>論理演算・実行系まで</p>
-        <p class="intro">各社の装置構成と研究成果をたどりながら、誤り耐性量子計算（FTQC）に必要な物理実装、誤り訂正、実行基盤を学ぶ日本語の技術ガイドです。</p>
+        <p class="intro">量子コンピュータ各社の装置構成と実験報告を手がかりに、誤り耐性量子計算（FTQC）に必要な物理実装、誤り訂正符号、実時間復号・HPC連携を解説する技術資料です。</p>
         <div class="actions">
           <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href="FTQC_Vendor_Guide.pdf" download>ダウンロード <span aria-hidden="true">↓</span></a>
@@ -52,27 +52,28 @@
           </div>
           <div class="book-bottom">森 俊夫<span>PHYSICS → CODES → EXECUTION</span></div>
         </div>
-        <p class="book-caption">SIX PLATFORMS · ONE THRESHOLD</p>
+        <p class="book-caption">全4部 17章 ＋ 付録・参考文献</p>
       </div>
     </section>
 
     <section class="revision wrap" id="revision" aria-labelledby="revision-title">
       <div class="section-heading">
-        <p class="eyebrow">v2026.12.9 / PUBLIC REVIEW EDITION</p>
-        <h2 id="revision-title">この公開版で扱う内容</h2>
-        <p>v2026.12.9では、第14章にQPU間の光インターコネクト多重化要件（double-click方式とSiV光量子メモリ補助方式の比較）と期待生成時間のスケーリング図を追補しました。</p>
+        <p class="eyebrow">公開版 v2026.12.9</p>
+        <h2 id="revision-title">この公開版の主な内容</h2>
+        <p>v2026.12.9 では第14章に QPU 間の光インターコネクト多重化要件（double-click 方式と SiV 光量子メモリ補助方式の比較・図 14.13）を追補し、v2026.12.8 では全17章・序文・付録の文章を推敲しました。</p>
       </div>
       <dl class="revision-list">
-        <div><dt>光インターコネクトの多重化要件とSiVメモリ補助</dt><dd>Rains上界とDEJMPS蒸留シミュレーションによる評価（arXiv:2612.19602v1）を取り上げ、低光子到達確率域でメモリ補助方式が並列リンク数を削減できる条件と、保存誤りによる損益分岐を示します。</dd></div>
-        <div><dt>分散Walking Cat</dt><dd>モジュール間の論理測定とベル対蒸留を図解します。19台構成が単一装置と同等の実行時間になるための供給条件も示します。</dd></div>
-        <div><dt>IQMのQEC研究環境と量子・GPU連携</dt><dd>Haloceneの公開仕様とロードマップ、設計ツールとQEC講座を紹介します。IQMとAMDが実機とGPUを使って検証した小規模の量子化学ワークフローも取り上げます。</dd></div>
-        <div><dt>分散FTQCと入力確定後の待ち時間</dt><dd>secp256k1を例に、公開鍵が判明する前の準備と判明後の計算を分けた分散FTQCの資源推定（約21秒）を紹介します。IonQの1試行約25.7日やcat方式のRSA-2048の期待実行時間とは、時間の起点と対象問題が異なることを説明します。</dd></div>
-        <div><dt>IonQのチップ製造とShorの資源見積もり</dt><dd>SkyWater買収とSuperion 256の製造状況、2027・2028年の計画を整理します。Walking Cat上のShorの見積もりと、secp256k1の楕円曲線離散対数の見積もり（約2万物理量子ビット・1試行約26日）を、実機実証ではない設計研究として解説します。</dd></div>
-        <div><dt>Googleのカラーコードと表面符号</dt><dd>Willowでのカラーコードの距離3→5の誤り抑制と、横断Clifford・magic stateの注入・格子手術を解説します。表面符号を主軸に、カラーコードを論理操作と資源準備に使う位置付けと、2026年の中性原子参入も取り上げます。</dd></div>
-        <div><dt>超伝導の高速QECと接続設計</dt><dd>トランズモンの制御・測定が誤り訂正の周期と誤り予算にどう影響するかを解説します。Googleの論理メモリ実験とIBMの符号・接続設計も取り上げます。</dd></div>
-        <div><dt>イオントラップのゲートと輸送</dt><dd>CZゲートの構成、レーザーパワーとゲート時間の関係、イオンの分離・合流と輸送経路の選び方を解説します。</dd></div>
-        <div><dt>中性原子の制御と精度</dt><dd>RydbergブロッケードによるCZゲートのパルス列と、レーザーパワー・速度・精度の関係を説明します。光ピンセットによる原子の再配置も図解します。</dd></div>
-        <div><dt>量子・HPC連携</dt><dd>実時間復号や装置制御と、HPC上の応用ワークフローの役割を整理します。理研・Quantinuumの「黎明」のH2更新も取り上げます。</dd></div>
+        <div><dt>光インターコネクトの多重化要件と SiV メモリ補助（v2026.12.9）</dt><dd>Warren ら（arXiv:2612.19602v1）による Rains 上界と DEJMPS 蒸留シミュレーションの評価をもとに、低光子到達確率域でメモリ補助方式が並列リンク本数を削減できる条件と、保存誤りによる損益分岐を図解しています。</dd></div>
+        <div><dt>全章の文章推敲（v2026.12.8）</dt><dd>全17章・序文・付録を見直し、定型的な言い回しや重複した注意書き、過剰な強調を整理して読みやすく改訂しました（数値・出典・図表の技術内容は維持しています）。</dd></div>
+        <div><dt>分散 Walking Cat</dt><dd>モジュール間の論理測定とベル対蒸留の工程を図示し、19台構成が単一装置と同等の実行時間になるためのベル対供給条件を確認します。</dd></div>
+        <div><dt>IQM の QEC 研究環境と量子・GPU 連携</dt><dd>Halocene の公開仕様とロードマップ、設計ツールや QEC 講座に加え、IQM と AMD が実機と GPU で検証した小規模な量子化学ワークフローを扱います。</dd></div>
+        <div><dt>分散 FTQC と入力確定後の待ち時間</dt><dd>secp256k1 を例に、公開鍵が判明する前の準備と判明後の計算を分けた分散 FTQC の資源推定（約21秒）を取り上げ、IonQ の1試行約25.7日や cat 方式の RSA-2048 見積もりと時間の起点や対象問題が異なる点を説明します。</dd></div>
+        <div><dt>IonQ のチップ製造と Shor の資源見積もり</dt><dd>SkyWater 買収と Superion 256 の製造状況、2027・2028年の計画に加え、Walking Cat 上の Shor や secp256k1 の楕円曲線離散対数の見積もり（約2万物理量子ビット・1試行約26日）を実機実証ではない設計研究として位置付けます。</dd></div>
+        <div><dt>Google のカラーコードと表面符号</dt><dd>Willow でのカラーコード距離3→5の誤り抑制や横断 Clifford・magic state 注入・格子手術を扱い、表面符号を主軸とする構成や2026年の中性原子参入も記しています。</dd></div>
+        <div><dt>超伝導の高速 QEC と接続設計</dt><dd>トランズモンの制御・測定が誤り訂正周期と誤り予算にどう効くかを、Google の論理メモリ実験と IBM の符号・接続設計を具体例に説明します。</dd></div>
+        <div><dt>イオントラップのゲートと輸送</dt><dd>CZ ゲートの構成、レーザーパワーとゲート時間の関係、イオンの分離・合流や輸送経路の選び方を扱います。</dd></div>
+        <div><dt>中性原子の制御と精度</dt><dd>Rydberg ブロッケードによる CZ ゲートのパルス列とレーザーパワー・速度・精度の関係、光ピンセットによる原子再配置の仕組みを説明します。</dd></div>
+        <div><dt>量子・HPC 連携</dt><dd>実時間復号や装置制御と HPC 上の応用ワークフローの役割分担をまとめ、理研・Quantinuum「黎明」の H2 更新にも触れています。</dd></div>
       </dl>
       <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.9">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
     </section>
@@ -80,40 +81,40 @@
     <section class="platforms" aria-labelledby="platforms-title">
       <div class="wrap">
         <div class="section-heading">
-          <p class="eyebrow">SIX HARDWARE PLATFORMS</p>
-          <h2 id="platforms-title">6つの方式、同じ一つの目標。</h2>
-          <p>方式ごとの設計原理と主要な実証を、共通の物差しで読み比べます。</p>
+          <p class="eyebrow">第3章〜第8章</p>
+          <h2 id="platforms-title">扱う6つのハードウェア方式</h2>
+          <p>方式ごとの物理実装、誤りモデル、主要な実証実験を共通の観点で比較します。</p>
         </div>
         <div class="platform-grid">
-          <a href="FTQC_Vendor_Guide.pdf#page=26"><span class="number">03 / SUPERCONDUCTING</span><h3>超伝導</h3><p>トランズモンの制御と測定から、Google・IBM・IQM の符号と接続設計までをたどります。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=60"><span class="number">04 / TRAPPED IONS</span><h3>イオントラップ</h3><p>共有振動と輸送が接続性や実行時間を決める仕組みから、Quantinuum と IonQ の実験までをたどります。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=92"><span class="number">05 / NEUTRAL ATOMS</span><h3>中性原子</h3><p>光ピンセットによる原子の移動と Rydberg ゲートから、損失の検出・補充と並列論理演算までをたどります。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=121"><span class="number">06 / PHOTONICS</span><h3>光量子</h3><p>光損失と資源状態の考え方から、融合型計算、外側符号、古典制御の期限までを比較します。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=135"><span class="number">07 / BOSONIC</span><h3>Cat・ボソニック</h3><p>振動子の物理的保護と外側符号の役割を分け、バイアスと実時間チェックの条件を整理します。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=148"><span class="number">08 / SILICON SPIN</span><h3>シリコンスピン</h3><p>量子ドットの制御と読み出しから、単位セルの実験と配列全体の論理性能の違いまでを整理します。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=26"><span class="number">03 / SUPERCONDUCTING</span><h3>超伝導</h3><p>トランズモンの制御と測定周期から、Google・IBM・IQM・Rigetti の符号設計と配線・接続までを扱います。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=60"><span class="number">04 / TRAPPED IONS</span><h3>イオントラップ</h3><p>共有振動とイオン輸送が接続性や実行時間に与える制約と、Quantinuum・IonQ の実験および設計を解説します。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=92"><span class="number">05 / NEUTRAL ATOMS</span><h3>中性原子</h3><p>光ピンセットによる原子移動と Rydberg ゲート、損失の検出・補充と並列論理演算の仕組みを説明します。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=121"><span class="number">06 / PHOTONICS</span><h3>光量子</h3><p>光損失と資源状態生成を起点に、融合型計算、GKP 符号、外側符号、古典制御の期限を比較します。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=135"><span class="number">07 / BOSONIC</span><h3>Cat・ボソニック</h3><p>振動子の物理的保護と外側符号の役割分担、ノイズバイアスを保つゲート条件と実時間チェックを扱います。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=148"><span class="number">08 / SILICON SPIN</span><h3>シリコンスピン</h3><p>量子ドットの制御・読み出し、単位セルの実証から多数配列で論理性能を得る際の共有制御制約までを扱います。</p></a>
         </div>
       </div>
     </section>
 
     <section class="themes wrap" aria-labelledby="themes-title">
       <div class="section-heading">
-        <p class="eyebrow">THREE PERSPECTIVES</p>
-        <h2 id="themes-title">装置からFTQCを読み解く。</h2>
+        <p class="eyebrow">本書の視点</p>
+        <h2 id="themes-title">装置・符号・研究史の3つの軸</h2>
       </div>
       <div class="theme-grid">
-        <article><span class="number">01 / PHYSICS</span><h3>物理実装</h3><p>超伝導、イオントラップ、中性原子、光量子、Cat・ボソニック、シリコンスピンの設計と主要実験をたどります。</p></article>
-        <article><span class="number">02 / CODES &amp; EXECUTION</span><h3>誤り訂正と実行基盤</h3><p>論理誤り率、符号の違い、実時間復号、資源の供給など、論理回路に必要な条件を比較します。</p></article>
-        <article><span class="number">03 / ROADMAPS</span><h3>研究史とロードマップ</h3><p>各社の実験や設計変更を時系列で整理し、公表された目標と、実現に必要な技術を確認します。</p></article>
+        <article><span class="number">01 / PHYSICS</span><h3>物理実装</h3><p>6方式の物理機構、結合トポロジ、測定・リセット、代表的な実証実験を横並びで比較できる形で説明します。</p></article>
+        <article><span class="number">02 / CODES &amp; EXECUTION</span><h3>誤り訂正と実行基盤</h3><p>符号パラメータ、実時間復号の遅延とスループット、マジック状態供給や HPC 連携の境界条件を比較します。</p></article>
+        <article><span class="number">03 / ROADMAPS</span><h3>研究史とロードマップ</h3><p>各社の実験や設計変更を因果と依存関係でたどり、公表された将来目標と統合までの残課題を整理しています。</p></article>
       </div>
     </section>
 
     <section class="contents" id="contents" aria-labelledby="contents-title">
       <div class="wrap contents-inner">
         <div class="contents-intro">
-          <p class="eyebrow">INSIDE THE GUIDE</p>
-          <h2 id="contents-title">比較の物差しから、<br>研究課題まで。</h2>
-          <p>全4部17章と付録で構成しています。章を選ぶとPDFの該当箇所を開きます。</p>
-          <p>右端のページ番号は本文の表記です。</p>
+          <p class="eyebrow">目次</p>
+          <h2 id="contents-title">第1章から付録・<br>参考文献まで</h2>
+          <p>全4部17章と付録で構成しています。各項目から PDF の該当ページを開けます。</p>
+          <p>右端のページ番号は本文の印刷ページです。</p>
         </div>
         <div class="parts">
           <h3 class="part"><span>PART I</span>比較の物差しと物理実装</h3>
@@ -156,33 +157,33 @@
 
     <section class="notes wrap" id="purpose" aria-labelledby="purpose-title">
       <div>
-        <p class="eyebrow">WHY PERPETUAL BETA</p>
-        <h2 id="purpose-title">公開の目的と、<br>比較・検証について</h2>
+        <p class="eyebrow">公開方針</p>
+        <h2 id="purpose-title">「永遠のβ版」としての公開と<br>証拠の扱い</h2>
       </div>
       <div>
-        <p>FTQCの研究成果や装置、各社のロードマップは変化し続けています。本書を無料で公開するのは、現時点の調査を広く利用していただき、読者からの訂正や新しい出典を取り入れながら継続的に検証・更新するためです。</p>
-        <p>本文では実機実験、シミュレーション、理論、将来計画などを区別しています。各方式の論理誤り率などを比較する際は、装置、符号、実験時間、受理条件をあわせて確認してください。出典と確認範囲の読み方は付録で説明しています。</p>
+        <p>FTQC の研究成果や装置仕様、各社のロードマップは更新が続きます。現時点の調査結果を公開して利用いただくとともに、読者からの指摘や新しい一次資料を反映して改訂を重ねるため、無料公開の形をとっています。</p>
+        <p>本文では実機実験、シミュレーション、理論解析、企業計画などを証拠区分として明示しています。論理誤り率等を比較する際は、装置構成、符号、実験時間、事後選択の有無をあわせてご参照ください。出典と参照範囲の読み方は付録Aにまとめています。</p>
       </div>
     </section>
 
     <section class="feedback wrap" id="feedback" aria-labelledby="feedback-title">
       <div class="feedback-head">
-        <p class="eyebrow">OPEN REVIEW</p>
-        <h2 id="feedback-title">一つの数値、一つの図から。<br>指摘をお寄せください。</h2>
+        <p class="eyebrow">レビュー募集</p>
+        <h2 id="feedback-title">部分レビュー・ご指摘の受付</h2>
         <a class="button accent" href="https://github.com/forest1040/ftqc-vendor-guide/issues/new">GitHubでIssueを作成 <span aria-hidden="true">↗</span></a>
       </div>
       <div class="feedback-body">
-        <p>研究者、エンジニア、ベンダー関係者、学生など、読者の皆さまからの部分レビューを歓迎します。一つの数値、図、節についての指摘や、より適切な一次資料の紹介だけでも歓迎します。</p>
-        <p>Issueには、読んだ版と該当する章・ページ、気になった記述を添えてください。一次資料があれば、リンクや図表番号もお知らせください。</p>
+        <p>研究者、エンジニア、学生、ベンダー関係者などからの部分レビューを募集しています。一つの数値、図、節に対するご指摘や、より適切な一次資料のご紹介だけでもお寄せいただければ幸いです。</p>
+        <p>Issue には、読んだ版（例：v2026.12.9）と該当する章・ページ、気になった記述をご記入ください。一次資料の URL や図表番号も添えていただけると助かります。</p>
         <p class="contacts">メールやXでも受け付けています。<br><a href="mailto:forest1040@gmail.com">forest1040@gmail.com</a> · <a href="https://x.com/forest1040">X @forest1040</a></p>
       </div>
     </section>
 
     <section class="closing wrap">
       <div>
-        <p class="eyebrow">START READING</p>
-        <h2>装置の向こうにある、誤り耐性へ。</h2>
-        <p>全17章・付録・参考文献を、1冊のPDFに。</p>
+        <p class="eyebrow">PDF 閲覧</p>
+        <h2>本文 PDF を開く</h2>
+        <p>全17章・付録・参考文献を1冊の PDF（389ページ・約3 MB）にまとめています。</p>
       </div>
       <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
     </section>
