@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全395ページの公開レビュー版PDF。超伝導・イオントラップ・中性原子・光量子・Cat・シリコンスピンの設計と誤り訂正、実行基盤を解説。GitHub Issuesで部分レビューを募集中。">
+  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全397ページの公開レビュー版PDF。超伝導・イオントラップ・中性原子・光量子・Cat・シリコンスピンの設計と誤り訂正、実行基盤を解説。GitHub Issuesで部分レビューを募集中。">
   <meta name="theme-color" content="#14233a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="各ベンダーのハードウェアから学ぶ FTQC 技術">
-  <meta property="og:description" content="物理実装から誤り訂正・論理演算・実行系まで。全395ページの公開レビュー版PDFを無料公開。">
+  <meta property="og:description" content="物理実装から誤り訂正・論理演算・実行系まで。全397ページの公開レビュー版PDFを無料公開。">
   <meta property="og:url" content="https://forest1040.github.io/ftqc-vendor-guide/">
   <link rel="canonical" href="https://forest1040.github.io/ftqc-vendor-guide/">
   <title>各ベンダーのハードウェアから学ぶ FTQC 技術</title>
@@ -36,8 +36,8 @@
           <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href="FTQC_Vendor_Guide.pdf" download>ダウンロード <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="file-info">森 俊夫 著 · 公開レビュー版 v2026.12.12 · 日本語 / 全395ページ / PDF 約3.1 MB<br>
-          基礎調査の基準日 2026年11月14日 · 本文最終改訂日 2026年12月25日</p>
+        <p class="file-info">森 俊夫 著 · 公開レビュー版 v2026.12.13 · 日本語 / 全397ページ / PDF 約3.1 MB<br>
+          基礎調査の基準日 2026年11月14日 · 本文最終改訂日 2026年12月27日</p>
       </div>
       <div class="book-area" aria-hidden="true">
         <div class="book">
@@ -58,11 +58,12 @@
 
     <section class="revision wrap" id="revision" aria-labelledby="revision-title">
       <div class="section-heading">
-        <p class="eyebrow">公開版 v2026.12.12</p>
+        <p class="eyebrow">公開版 v2026.12.13</p>
         <h2 id="revision-title">この公開版の主な内容</h2>
-        <p>v2026.12.12 では第7章（および第14章 Alice &amp; Bob 節目表・第11章からの参照）に、RSA-2048 素因数分解の無雑音論理資源を前処理・位相蓄積量子コア・多重離散対数後処理の3段階で削減する研究（Chailloux ら、arXiv:2612.28634v1・図 7.9）と、物理 cat コンパイル見積もりとの階層差を追補しました。</p>
+        <p>v2026.12.13 では第13章（および第14章 IBM 節・第17章からの参照）に、コホモロジー作用素と位相的プリミティブを用いて qLDPC 符号上の定数深さ対角非 Clifford ゲートを分類・構成する研究（Hsin・Kobayashi・Zhu、arXiv:2612.41411v1・図 13.3）と、有限長実機設計との境界を追補しました。</p>
       </div>
       <dl class="revision-list">
+        <div><dt>qLDPC 定数深さ対角非 Clifford ゲートの分類と均衡対称積符号（v2026.12.13）</dt><dd>複数膜の横断交差を数えるカップ積（カラーコード型）と、単一膜の自己交差を高次 Pontryagin べきで数える射影的 qLDPC 符号（Hsin・Kobayashi・Zhu、arXiv:2612.41411v1）を対比し、対称積符号による対角 Clifford 階層全体の生成および均衡4次対称積符号による準線形距離 Ω(N/log<sup>3</sup> N) での N<sup>1−ε</sup> 個別論理 T・CS ゲートと未解決課題を整理しています。</dd></div>
         <div><dt>RSA-2048 の無雑音論理資源3段階削減 Shor Cuts（v2026.12.12）</dt><dd>実運用鍵の素数窓・法12合同条件による指数レジスタ短縮、33量子ビット剰余アキュムレータを廃止する位相蓄積（RNS-PA）、小指数多重離散対数への後処理帰着（Chailloux ら、arXiv:2612.28634v1）を取り上げ、標準構成 1,388 論理量子ビット・期待 Toffoli 数 5.54×10⁹（省空間 1,200 論理量子ビット）までのトレードオフと物理 QEC・工場層への未反映境界を図解しています。</dd></div>
         <div><dt>117万原子生体膜系の反復 QSCI とオンプレミス IQM・GPU 統合（v2026.12.11）</dt><dd>MD・QM/MM・射影型埋め込みで CAS(26,26)（52量子ビット）を切り出し波動関数漏れ量を回路疎化へ還流する反復 QSCI と、LRZ の MQSS SLURM（<code>--gres=qpu:1</code>）・QAN（共有 InfiniBand 網）による Euro-Q-Exa System 1（IQM Emerald）共同予約および 1,200 基 H100 GPU 強スケーリング（10億配置で並列効率 97.4%）を図解しています。</dd></div>
         <div><dt>3平面スタック型中性原子設計と同期 ISA 評価（v2026.12.10）</dt><dd>ツイーザ軸方向に補充・測定・処理の3平面を約 70 µm 間隔で積層する1万原子級の設計研究（Cornillot ら、arXiv:2612.38797v1）を取り上げ、SE 単独周期（1.75 ms）と論理演算込みの平均周期（5.1 ms）、22ビット加算器の資源見積もり（9,312原子・700ラウンド・3.57秒）および投影物理雑音の前提条件を図解しています。</dd></div>
@@ -78,7 +79,7 @@
         <div><dt>中性原子の制御と精度</dt><dd>Rydberg ブロッケードによる CZ ゲートのパルス列とレーザーパワー・速度・精度の関係、光ピンセットによる原子再配置の仕組みを説明します。</dd></div>
         <div><dt>量子・HPC 連携</dt><dd>実時間復号や装置制御と HPC 上の応用ワークフローの役割分担をまとめ、理研・Quantinuum「黎明」の H2 更新にも触れています。</dd></div>
       </dl>
-      <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.12">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
+      <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.13">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
     </section>
 
     <section class="platforms" aria-labelledby="platforms-title">
@@ -144,15 +145,15 @@
           </ol>
           <h3 class="part"><span>PART IV</span>各社の研究の経緯とロードマップ</h3>
           <ol class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=238"><span>14</span><strong>各社のロードマップと技術課題</strong><small>p. 228</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=278"><span>15</span><strong>実験・推定・対応でつなぐ研究史</strong><small>p. 268</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=290"><span>16</span><strong>年度別マイルストーン</strong><small>p. 280</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=355"><span>17</span><strong>統合されたFTQCの研究課題</strong><small>p. 345</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=240"><span>14</span><strong>各社のロードマップと技術課題</strong><small>p. 230</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=280"><span>15</span><strong>実験・推定・対応でつなぐ研究史</strong><small>p. 270</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=292"><span>16</span><strong>年度別マイルストーン</strong><small>p. 282</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=357"><span>17</span><strong>統合されたFTQCの研究課題</strong><small>p. 347</small></a></li>
           </ol>
           <h3 class="part"><span>APPENDIX</span>付録と参考文献</h3>
           <ol class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=364"><span>A</span><strong>記号と実験条件の読み方</strong><small>p. 354</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=376"><span>—</span><strong>参考文献</strong><small>p. 366</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=366"><span>A</span><strong>記号と実験条件の読み方</strong><small>p. 356</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=378"><span>—</span><strong>参考文献</strong><small>p. 368</small></a></li>
           </ol>
         </div>
       </div>
@@ -177,7 +178,7 @@
       </div>
       <div class="feedback-body">
         <p>研究者、エンジニア、学生、ベンダー関係者などからの部分レビューを募集しています。一つの数値、図、節に対するご指摘や、より適切な一次資料のご紹介だけでもお寄せいただければ幸いです。</p>
-        <p>Issue には、読んだ版（例：v2026.12.12）と該当する章・ページ、気になった記述をご記入ください。一次資料の URL や図表番号も添えていただけると助かります。</p>
+        <p>Issue には、読んだ版（例：v2026.12.13）と該当する章・ページ、気になった記述をご記入ください。一次資料の URL や図表番号も添えていただけると助かります。</p>
         <p class="contacts">メールやXでも受け付けています。<br><a href="mailto:forest1040@gmail.com">forest1040@gmail.com</a> · <a href="https://x.com/forest1040">X @forest1040</a></p>
       </div>
     </section>
@@ -186,7 +187,7 @@
       <div>
         <p class="eyebrow">PDF 閲覧</p>
         <h2>本文 PDF を開く</h2>
-        <p>全17章・付録・参考文献を1冊の PDF（395ページ・約3.1 MB）にまとめています。</p>
+        <p>全17章・付録・参考文献を1冊の PDF（397ページ・約3.1 MB）にまとめています。</p>
       </div>
       <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
     </section>
