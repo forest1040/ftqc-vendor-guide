@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全398ページの公開レビュー版PDF。超伝導・イオントラップ・中性原子・光量子・Cat・シリコンスピンの設計と誤り訂正、実行基盤を解説。GitHub Issuesで部分レビューを募集中。">
+  <meta name="description" content="各ベンダーのハードウェアから学ぶ FTQC 技術。森 俊夫著、全400ページの公開レビュー版PDF。超伝導・イオントラップ・中性原子・光量子・Cat・シリコンスピンの設計と誤り訂正、実行基盤を解説。GitHub Issuesで部分レビューを募集中。">
   <meta name="theme-color" content="#14233a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="各ベンダーのハードウェアから学ぶ FTQC 技術">
-  <meta property="og:description" content="物理実装から誤り訂正・論理演算・実行系まで。全398ページの公開レビュー版PDFを無料公開。">
+  <meta property="og:description" content="物理実装から誤り訂正・論理演算・実行系まで。全400ページの公開レビュー版PDFを無料公開。">
   <meta property="og:url" content="https://forest1040.github.io/ftqc-vendor-guide/">
   <link rel="canonical" href="https://forest1040.github.io/ftqc-vendor-guide/">
   <title>各ベンダーのハードウェアから学ぶ FTQC 技術</title>
@@ -36,7 +36,7 @@
           <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href="FTQC_Vendor_Guide.pdf" download>ダウンロード <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="file-info">森 俊夫 著 · 公開レビュー版 v2026.12.14 · 日本語 / 全398ページ / PDF 約3.1 MB<br>
+        <p class="file-info">森 俊夫 著 · 公開レビュー版 v2026.12.15 · 日本語 / 全400ページ / PDF 約3.2 MB<br>
           基礎調査の基準日 2026年11月14日 · 本文最終改訂日 2026年12月29日</p>
       </div>
       <div class="book-area" aria-hidden="true">
@@ -58,11 +58,12 @@
 
     <section class="revision wrap" id="revision" aria-labelledby="revision-title">
       <div class="section-heading">
-        <p class="eyebrow">公開版 v2026.12.14</p>
+        <p class="eyebrow">公開版 v2026.12.15</p>
         <h2 id="revision-title">この公開版の主な内容</h2>
-        <p>v2026.12.14 では第13章（および第17章からの参照）に、LLM を用いて qLDPC 符号・シンドローム抽出回路・復号器を二重ループで共同探索する OmniQEC（Yan ら、arXiv:2607.25865v1・図 13.4）と、静的代理指標・論理量子ビット数・物理配線制約に関する読み分けを追補しました。</p>
+        <p>v2026.12.15 では第5章（および第14章 Pasqal 節からの参照）に、連続運転型中性原子論理メモリの端から端の設計研究 Theseus（Aasen ら、arXiv:2612.35071v1・図 5.24）を追補し、輸送が支配的な1周期時間（5.15–8.05 ms）と LDU に伴う誤り抑制の非対称、容量・寿命のトレードオフを整理しました。</p>
       </div>
       <dl class="revision-list">
+        <div><dt>連続運転型中性原子論理メモリの設計研究 Theseus（v2026.12.15）</dt><dd><sup>171</sup>Yb と3組の2D AOD（最大 150 トーン/軸）による1次元4領域コア（Aasen ら、arXiv:2612.35071v1）を取り上げ、テレポーテーション型 LDU による毎周期の全データ原子更新、フルコア1周期 5.15–8.05 ms の内訳（輸送・列整列が支配的）、Λ<sub>X</sub>=4.05(7)・Λ<sub>Z</sub>=6.53(18) の非対称、d=11 での上限 n<sub>max</sub>=9・電力上限 11.4 W・最大論理寿命 1.8×10<sup>4</sup> s と評価境界を図解しています。</dd></div>
         <div><dt>LLM 主導の符号・回路・復号器共同設計 OmniQEC（v2026.12.14）</dt><dd>4つの qLDPC 符号族と3種の LLM バックエンドを対象にした Slow–Fast 二重ループ構成（Yan ら、arXiv:2607.25865v1）を取り上げ、代理指標 Φ<sub>code</sub>=kd<sup>2</sup>/n と回路レベル p<sub>LER</sub> の順位逆転、アブレーション結果、BB 基準（k=12）と発見符号（主に k=2–4）の論理数・物理配線・論理ゲート未考慮の境界を図解しています。</dd></div>
         <div><dt>qLDPC 定数深さ対角非 Clifford ゲートの分類と均衡対称積符号（v2026.12.13）</dt><dd>複数膜の横断交差を数えるカップ積（カラーコード型）と、単一膜の自己交差を高次 Pontryagin べきで数える射影的 qLDPC 符号（Hsin・Kobayashi・Zhu、arXiv:2612.41411v1）を対比し、対称積符号による対角 Clifford 階層全体の生成および均衡4次対称積符号による準線形距離 Ω(N/log<sup>3</sup> N) での N<sup>1−ε</sup> 個別論理 T・CS ゲートと未解決課題を整理しています。</dd></div>
         <div><dt>RSA-2048 の無雑音論理資源3段階削減 Shor Cuts（v2026.12.12）</dt><dd>実運用鍵の素数窓・法12合同条件による指数レジスタ短縮、33量子ビット剰余アキュムレータを廃止する位相蓄積（RNS-PA）、小指数多重離散対数への後処理帰着（Chailloux ら、arXiv:2612.28634v1）を取り上げ、標準構成 1,388 論理量子ビット・期待 Toffoli 数 5.54×10⁹（省空間 1,200 論理量子ビット）までのトレードオフと物理 QEC・工場層への未反映境界を図解しています。</dd></div>
@@ -80,7 +81,7 @@
         <div><dt>中性原子の制御と精度</dt><dd>Rydberg ブロッケードによる CZ ゲートのパルス列とレーザーパワー・速度・精度の関係、光ピンセットによる原子再配置の仕組みを説明します。</dd></div>
         <div><dt>量子・HPC 連携</dt><dd>実時間復号や装置制御と HPC 上の応用ワークフローの役割分担をまとめ、理研・Quantinuum「黎明」の H2 更新にも触れています。</dd></div>
       </dl>
-      <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.14">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
+      <a class="button secondary" href="https://github.com/forest1040/ftqc-vendor-guide/releases/tag/v2026.12.15">GitHubで公開版を確認 <span aria-hidden="true">↗</span></a>
     </section>
 
     <section class="platforms" aria-labelledby="platforms-title">
@@ -94,9 +95,9 @@
           <a href="FTQC_Vendor_Guide.pdf#page=26"><span class="number">03 / SUPERCONDUCTING</span><h3>超伝導</h3><p>トランズモンの制御と測定周期から、Google・IBM・IQM・Rigetti の符号設計と配線・接続までを扱います。</p></a>
           <a href="FTQC_Vendor_Guide.pdf#page=60"><span class="number">04 / TRAPPED IONS</span><h3>イオントラップ</h3><p>共有振動とイオン輸送が接続性や実行時間に与える制約と、Quantinuum・IonQ の実験および設計を解説します。</p></a>
           <a href="FTQC_Vendor_Guide.pdf#page=92"><span class="number">05 / NEUTRAL ATOMS</span><h3>中性原子</h3><p>光ピンセットによる原子移動と Rydberg ゲート、損失の検出・補充と並列論理演算の仕組みを説明します。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=121"><span class="number">06 / PHOTONICS</span><h3>光量子</h3><p>光損失と資源状態生成を起点に、融合型計算、GKP 符号、外側符号、古典制御の期限を比較します。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=135"><span class="number">07 / BOSONIC</span><h3>Cat・ボソニック</h3><p>振動子の物理的保護と外側符号の役割分担、ノイズバイアスを保つゲート条件と実時間チェックを扱います。</p></a>
-          <a href="FTQC_Vendor_Guide.pdf#page=150"><span class="number">08 / SILICON SPIN</span><h3>シリコンスピン</h3><p>量子ドットの制御・読み出し、単位セルの実証から多数配列で論理性能を得る際の共有制御制約までを扱います。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=123"><span class="number">06 / PHOTONICS</span><h3>光量子</h3><p>光損失と資源状態生成を起点に、融合型計算、GKP 符号、外側符号、古典制御の期限を比較します。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=137"><span class="number">07 / BOSONIC</span><h3>Cat・ボソニック</h3><p>振動子の物理的保護と外側符号の役割分担、ノイズバイアスを保つゲート条件と実時間チェックを扱います。</p></a>
+          <a href="FTQC_Vendor_Guide.pdf#page=152"><span class="number">08 / SILICON SPIN</span><h3>シリコンスピン</h3><p>量子ドットの制御・読み出し、単位セルの実証から多数配列で論理性能を得る際の共有制御制約までを扱います。</p></a>
         </div>
       </div>
     </section>
@@ -132,29 +133,29 @@
             <li><a href="FTQC_Vendor_Guide.pdf#page=26"><span>03</span><strong>超伝導</strong><small>p. 16</small></a></li>
             <li><a href="FTQC_Vendor_Guide.pdf#page=60"><span>04</span><strong>イオントラップ</strong><small>p. 50</small></a></li>
             <li><a href="FTQC_Vendor_Guide.pdf#page=92"><span>05</span><strong>中性原子</strong><small>p. 82</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=121"><span>06</span><strong>光量子</strong><small>p. 111</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=135"><span>07</span><strong>Cat・ボソニック</strong><small>p. 125</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=150"><span>08</span><strong>シリコンスピン</strong><small>p. 140</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=123"><span>06</span><strong>光量子</strong><small>p. 113</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=137"><span>07</span><strong>Cat・ボソニック</strong><small>p. 127</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=152"><span>08</span><strong>シリコンスピン</strong><small>p. 142</small></a></li>
           </ol>
           <h3 class="part"><span>PART III</span>実行系と方式横断の研究課題</h3>
           <ol class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=165"><span>09</span><strong>古典制御・実時間復号・資源供給</strong><small>p. 155</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=182"><span>10</span><strong>量子・HPC統合とFTQC実行基盤</strong><small>p. 172</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=202"><span>11</span><strong>方式比較のケーススタディ</strong><small>p. 192</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=217"><span>12</span><strong>ハードウェア方式の横断比較表</strong><small>p. 207</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=230"><span>13</span><strong>量子誤り訂正符号と光学資源</strong><small>p. 220</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=167"><span>09</span><strong>古典制御・実時間復号・資源供給</strong><small>p. 157</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=184"><span>10</span><strong>量子・HPC統合とFTQC実行基盤</strong><small>p. 174</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=204"><span>11</span><strong>方式比較のケーススタディ</strong><small>p. 194</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=219"><span>12</span><strong>ハードウェア方式の横断比較表</strong><small>p. 209</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=232"><span>13</span><strong>量子誤り訂正符号と光学資源</strong><small>p. 222</small></a></li>
           </ol>
           <h3 class="part"><span>PART IV</span>各社の研究の経緯とロードマップ</h3>
           <ol class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=241"><span>14</span><strong>各社のロードマップと技術課題</strong><small>p. 231</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=281"><span>15</span><strong>実験・推定・対応でつなぐ研究史</strong><small>p. 271</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=293"><span>16</span><strong>年度別マイルストーン</strong><small>p. 283</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=358"><span>17</span><strong>統合されたFTQCの研究課題</strong><small>p. 348</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=243"><span>14</span><strong>各社のロードマップと技術課題</strong><small>p. 233</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=283"><span>15</span><strong>実験・推定・対応でつなぐ研究史</strong><small>p. 273</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=295"><span>16</span><strong>年度別マイルストーン</strong><small>p. 285</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=360"><span>17</span><strong>統合されたFTQCの研究課題</strong><small>p. 350</small></a></li>
           </ol>
           <h3 class="part"><span>APPENDIX</span>付録と参考文献</h3>
           <ol class="chapters">
-            <li><a href="FTQC_Vendor_Guide.pdf#page=367"><span>A</span><strong>記号と実験条件の読み方</strong><small>p. 357</small></a></li>
-            <li><a href="FTQC_Vendor_Guide.pdf#page=379"><span>—</span><strong>参考文献</strong><small>p. 369</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=369"><span>A</span><strong>記号と実験条件の読み方</strong><small>p. 359</small></a></li>
+            <li><a href="FTQC_Vendor_Guide.pdf#page=381"><span>—</span><strong>参考文献</strong><small>p. 371</small></a></li>
           </ol>
         </div>
       </div>
@@ -179,7 +180,7 @@
       </div>
       <div class="feedback-body">
         <p>研究者、エンジニア、学生、ベンダー関係者などからの部分レビューを募集しています。一つの数値、図、節に対するご指摘や、より適切な一次資料のご紹介だけでもお寄せいただければ幸いです。</p>
-        <p>Issue には、読んだ版（例：v2026.12.14）と該当する章・ページ、気になった記述をご記入ください。一次資料の URL や図表番号も添えていただけると助かります。</p>
+        <p>Issue には、読んだ版（例：v2026.12.15）と該当する章・ページ、気になった記述をご記入ください。一次資料の URL や図表番号も添えていただけると助かります。</p>
         <p class="contacts">メールやXでも受け付けています。<br><a href="mailto:forest1040@gmail.com">forest1040@gmail.com</a> · <a href="https://x.com/forest1040">X @forest1040</a></p>
       </div>
     </section>
@@ -188,7 +189,7 @@
       <div>
         <p class="eyebrow">PDF 閲覧</p>
         <h2>本文 PDF を開く</h2>
-        <p>全17章・付録・参考文献を1冊の PDF（398ページ・約3.1 MB）にまとめています。</p>
+        <p>全17章・付録・参考文献を1冊の PDF（400ページ・約3.2 MB）にまとめています。</p>
       </div>
       <a class="button primary" href="FTQC_Vendor_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a>
     </section>
